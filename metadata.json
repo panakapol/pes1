@@ -1,0 +1,6 @@
+{
+  "name": "เจ้าหลอกข่อย",
+  "description": "แอปคู่ใจกันมิจฉาชีพ หยุดคิดก่อนเชื่อ ปลอดภัยก่อนโอน ตรวจเบอร์โทร เลขบัญชี เฝ้าชีพจรและลมหายใจระหว่างสาย พร้อมสายด่วนฉุกเฉิน 1441",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

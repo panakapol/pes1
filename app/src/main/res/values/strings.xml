@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">เจ้าหลอกข่อย</string>
+    <string name="app_tagline">หยุดคิดก่อนเชื่อ ปลอดภัยก่อนโอน</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">หน้าแรก</string>
+    <string name="nav_check">ตรวจสอบ</string>
+    <string name="nav_tips">ทริค</string>
+    <string name="nav_emergency">ฉุกเฉิน</string>
+    <string name="nav_account">บัญชี</string>
+
+    <!-- Home Screen -->
+    <string name="home_status_safe">วันนี้ปลอดภัยดี</string>
+    <string name="home_status_blocked_fmt">กันสายเสี่ยงให้แล้ว %1$d ครั้งเดือนนี้</string>
+    <string name="home_status_watching">เฝ้าอยู่</string>
+    <string name="home_search_placeholder">ใส่เบอร์โทร หรือเลขบัญชีที่สงสัย</string>
+    <string name="home_action_check_phone">ตรวจเบอร์โทร</string>
+    <string name="home_action_check_bank">ตรวจเลขบัญชี</string>
+    <string name="home_action_emergency">ช่วยเหลือฉุกเฉิน</string>
+    <string name="home_are_you_ok">คุณโอเคไหม?</string>
+    <string name="home_smartwatch_connected_fmt">Smartwatch เชื่อมอยู่ · %1$d BPM ปกติ</string>
+    <string name="home_smartwatch_disconnected">Smartwatch ยังไม่เชื่อม · แตะเพื่อตั้งค่า</string>
+    <string name="home_premium_title">เจ้าหลอกข่อย Premium</string>
+    <string name="home_premium_subtitle">เฝ้าชีพจรกับ Smartwatch ตลอดสาย</string>
+    <string name="home_demo_call_banner">ลองจำลองสายเรียกเข้า</string>
+    <string name="home_demo_call_subtitle">ดูการเตือนสายแปลก ชีพจร และลมหายใจ</string>
+
+    <!-- Check Screen -->
+    <string name="check_title">ตรวจสอบ</string>
+    <string name="check_tab_phone">เบอร์โทร</string>
+    <string name="check_tab_bank">เลขบัญชี</string>
+    <string name="check_button">ตรวจ</string>
+    <string name="check_phone_hint">เช่น 081-234-5678</string>
+    <string name="check_bank_hint">เช่น 123-4-56789-0</string>
+    <string name="check_high_risk_phone">เสี่ยงสูง · เบอร์มิจฉาชีพ</string>
+    <string name="check_high_risk_bank">เสี่ยงสูง · บัญชีมิจฉาชีพ</string>
+    <string name="check_high_risk_subtitle">อย่าเพิ่งเชื่อ ตรวจสอบก่อนเด้อ!</string>
+    <string name="check_report_count_label">มีคนแจ้ง</string>
+    <string name="check_report_count_fmt">%1$d ครั้ง</string>
+    <string name="check_first_seen_label">พบครั้งแรก</string>
+    <string name="check_pattern_label">รูปแบบที่พบ</string>
+    <string name="check_calm_reminder">ใจเย็น ๆ อย่าเพิ่งรีบโอนเงิน หยุดคิดก่อนเชื่อ</string>
+    <string name="check_safe_title">ไม่พบประวัติเสี่ยง</string>
+    <string name="check_safe_subtitle">ชื่อบัญชีตรงกับที่คุณจะโอนไหม ตรวจสอบก่อนทำรายการทุกครั้ง</string>
+    <string name="check_safe_phone_subtitle">ยังไม่พบรายงานความเสี่ยง แต่ควรระวังอย่ารีบโอนหรือบอกรหัส OTP</string>
+    <string name="check_verified_badge">ผ่านการตรวจสอบ</string>
+    <string name="check_disclaimer">ผลตรวจเป็นข้อมูลประกอบการตัดสินใจ ยังไม่รับประกัน 100% ถ้าสงสัยให้โทร 1441</string>
+    <string name="check_call_1441">โทรสายด่วน 1441</string>
+    <string name="check_report_button">รายงานเบอร์นี้</string>
+    <string name="check_report_bank_button">รายงานบัญชีนี้</string>
+
+    <!-- Tips Screen -->
+    <string name="tips_title">ทริคกันมิจฉาชีพ</string>
+    <string name="tips_hero_title">หยุดคิดก่อนเชื่อ ปลอดภัยก่อนโอน</string>
+    <string name="tips_hero_subtitle">ถ้าใครเร่งให้โอนเงิน ให้วางสายก่อน แล้วโทรกลับเบอร์ทางการเอง</string>
+
+    <!-- Emergency Screen -->
+    <string name="emergency_title">ช่วยเหลือฉุกเฉิน</string>
+    <string name="emergency_subtitle">ถูกหลอกแล้ว? ใจเย็น ๆ เจ้าหลอกข่อยอยู่ข้างคุณ ทำตามนี้ทีละขั้น</string>
+    <string name="emergency_hotline_title">โทรสายด่วน 1441</string>
+    <string name="emergency_hotline_subtitle">ปรึกษาเมื่อถูกหลอกทางโทรศัพท์</string>
+    <string name="emergency_steps_title">ทำทันทีเมื่อโอนเงินไปแล้ว</string>
+    <string name="emergency_step_1">โทรแจ้งธนาคาร เพื่อขออายัดบัญชี</string>
+    <string name="emergency_step_2">เก็บหลักฐาน สลิป แชต และเบอร์ที่โทรมา</string>
+    <string name="emergency_step_3">แจ้งความ แล้วรายงานเบอร์ในแอป</string>
+    <string name="emergency_contact_label">ผู้ติดต่อฉุกเฉิน</string>
+    <string name="emergency_call_action">โทร</string>
+    <string name="emergency_add_contact">เพิ่มผู้ติดต่อฉุกเฉิน</string>
+
+    <!-- Account Screen -->
+    <string name="account_title">บัญชี</string>
+    <string name="account_free_badge">แพ็กเกจ Free</string>
+    <string name="account_premium_badge">แพ็กเกจ Premium</string>
+    <string name="account_upgrade_title">อัปเกรดเป็น Premium</string>
+    <string name="account_upgrade_subtitle">เชื่อม Smartwatch เฝ้าชีพจร ฿59 ต่อเดือน</string>
+    <string name="account_smartwatch_menu">เชื่อม Smartwatch</string>
+    <string name="account_contacts_menu">ผู้ติดต่อฉุกเฉิน</string>
+    <string name="account_notifications_menu">การแจ้งเตือน</string>
+    <string name="account_privacy_menu">ความเป็นส่วนตัว</string>
+    <string name="account_help_menu">ศูนย์ช่วยเหลือ</string>
+    <string name="account_logout">ออกจากระบบ</string>
+
+    <!-- Smartwatch Screen -->
+    <string name="smartwatch_title">เชื่อม Smartwatch</string>
+    <string name="smartwatch_connected_badge">เชื่อมต่อแล้ว</string>
+    <string name="smartwatch_disconnected_badge">ยังไม่เชื่อมต่อ</string>
+    <string name="smartwatch_vibrate_title">สั่นเตือนที่นาฬิกา</string>
+    <string name="smartwatch_vibrate_desc">รู้ทันทีแม้มือถืออยู่ในกระเป๋า</string>
+    <string name="smartwatch_unknown_only_title">เฝ้าดูเฉพาะสายไม่รู้จัก</string>
+    <string name="smartwatch_unknown_only_desc">ปิดไว้จะเฝ้าทุกสายที่คุย</string>
+    <string name="smartwatch_phone_sound_title">เสียงเตือนบนมือถือ</string>
+    <string name="smartwatch_phone_sound_desc">ปิดไว้เมื่ออยู่ใกล้คนอื่น</string>
+
+    <!-- Package Screen -->
+    <string name="package_title">เลือกแพ็กเกจ</string>
+    <string name="package_current">แพ็กเกจปัจจุบัน</string>
+    <string name="package_recommended">แนะนำ</string>
+    <string name="package_free_forever">ฟรีตลอด</string>
+    <string name="package_per_month">ต่อเดือน</string>
+    <string name="package_start_premium">เริ่มใช้ Premium</string>
+    <string name="package_active_premium">กำลังใช้งาน Premium อยู่</string>
+
+    <!-- Call Guard Screens -->
+    <string name="call_incoming">สายเข้า</string>
+    <string name="call_unknown">ไม่รู้จักเบอร์นี้</string>
+    <string name="call_new_number_title">เบอร์ใหม่เอี่ยม ยังไม่มีประวัติ</string>
+    <string name="call_new_number_subtitle">ระวังตัวไว้ก่อนเด้อ</string>
+    <string name="call_new_number_body">อย่าบอกเลขบัตร รหัส OTP หรือโอนเงินให้ใครทางโทรศัพท์ ไม่ว่าจะอ้างว่าเป็นใคร</string>
+    <string name="call_view_tips">ดูทริคมิจฉาชีพระหว่างสาย</string>
+    <string name="call_decline">ปฏิเสธ</string>
+    <string name="call_accept">รับสาย</string>
+    <string name="call_talking_fmt">กำลังสนทนา · %1$s</string>
+    <string name="call_speaker">ลำโพง</string>
+    <string name="call_watch_hr">เฝ้าชีพจร</string>
+    <string name="call_watch_breath">เฝ้าลมหายใจ</string>
+    <string name="call_smartwatch">นาฬิกา</string>
+    <string name="call_ok_button">ฉันโอเค</string>
+    <string name="call_pause_10s">พักสายตั้งสติ 10 วิ</string>
+    <string name="call_breathe_10s">หายใจลึก ๆ 10 วิ</string>
+
+    <!-- Accessibility descriptions -->
+    <string name="cd_back">ย้อนกลับ</string>
+    <string name="cd_notifications">การแจ้งเตือน</string>
+    <string name="cd_brand_shield">โลโก้เจ้าหลอกข่อย</string>
+    <string name="cd_search">ค้นหา</string>
+    <string name="cd_warning">คำเตือนความเสี่ยงสูง</string>
+    <string name="cd_safe_shield">ปลอดภัย ไม่พบความเสี่ยง</string>
+    <string name="cd_close">ปิด</string>
+    <string name="cd_end_call">วางสาย</string>
+</resources>
